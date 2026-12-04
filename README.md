@@ -38,7 +38,7 @@ de 03/12/2026.
 
 ## Licença e créditos
 
-- Este repositório está sob a licença MIT (ver `LICENSE`).
+- Este repositório está sob a licença GPLv3 (ver `LICENSE`).
 - O tema de Desktop é um recolorido do SolidDark v1.4, de MasterGroosha
   (MIT).
 - O tema de Android foi convertido a partir do tema de Desktop com o
